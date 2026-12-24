@@ -9,6 +9,9 @@ updates:
       interval: monthly
     open-pull-requests-limit: 5
     groups:
+      # vitest and its coverage provider require the exact same version.
+      vitest:
+        patterns: ['vitest', '@vitest/*']
       dev-dependencies:
         patterns: ['*']
         update-types: [minor, patch]
